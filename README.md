@@ -54,3 +54,6 @@ An end-to-end **28 GHz 6G wireless research portfolio** built with **NVIDIA Sion
 ├── multicell_6g_scheduler_benchmark.png          # Module 4 multi-cell SINR & MAC throughput benchmark
 ├── isac_6g_range_doppler_comm.png                # Module 5 2D Range-Doppler map & comm BER plot
 └── README.md
+Yelchuru Venkata Praneeth
+
+NVIDIA 6G Developer Program Member | Electronics & Communication Engineering (ECE)
