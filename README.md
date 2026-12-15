@@ -57,4 +57,5 @@ An end-to-end **28 GHz 6G wireless research portfolio** built with **NVIDIA Sion
 
 AUTHOR
 Yelchuru Venkata Praneeth
+praneethyelchuru15@gmail.com
 NVIDIA 6G Developer Program Member | Electronics & Communication Engineering (ECE)
