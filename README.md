@@ -1,5 +1,13 @@
 # 6G mmWave Ray Tracing, AI-RAN & Closed-Loop ISAC Simulation Suite
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25304295.svg)](https://doi.org/10.5281/zenodo.25304295)
+[![Sionna](https://img.shields.io/badge/NVIDIA%20Sionna-v2.2.1-76B900?logo=nvidia&logoColor=white)](https://github.com/NVlabs/sionna)
+[![PyTorch](https://img.shields.io/badge/PyTorch-AI--RAN-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![TensorRT](https://img.shields.io/badge/TensorRT-11.5%20FP16-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/tensorrt)
+
+> **Published Preprint:** *Bridging 6G Concepts to Reality: An End-to-End Digital Twin for AI-Native mmWave Sensing and Communication*  
+> **DOI:** [`10.5281/zenodo.25304295`](https://doi.org/10.5281/zenodo.25304295)
+
 An end-to-end **28 GHz 6G wireless research portfolio** built with **NVIDIA Sionna 2.2.1**, **Mitsuba 3 / Dr.Jit**, **PyTorch**, **TensorRT 11.5**, and **Ansys HFSS** far-field electromagnetic data. This repository bridges full-wave antenna physics and 3D urban canyon ray tracing with sub-millisecond TensorRT-accelerated AI-RAN receivers, closed-loop Integrated Sensing and Communication (ISAC), and 3GPP Release 19 self-healing air-interface guardrails.
 
 ---
@@ -83,11 +91,3 @@ An end-to-end **28 GHz 6G wireless research portfolio** built with **NVIDIA Sion
 ├── closed_loop_isac_mahalanobis_bler_benchmark.png            # Module 8 coded BLER, Mahalanobis & beam steering plot
 ├── self_healing_6g_isac_guardrail_benchmark.png               # Module 9 16x AI-CSI, blockage HO & guardrail plot
 └── README.md
-
-
-Author
-Yelchuru Venkata Praneeth
-
-praneethyelchuru15@gmail.com
-
-NVIDIA 6G Developer Program Member | Electronics & Communication Engineering (ECE)
