@@ -92,3 +92,7 @@ An end-to-end **28 GHz 6G wireless research portfolio** built with **NVIDIA Sion
 ├── closed_loop_isac_mahalanobis_bler_benchmark.png            # Module 8 coded BLER, Mahalanobis & beam steering plot
 ├── self_healing_6g_isac_guardrail_benchmark.png               # Module 9 16x AI-CSI, blockage HO & guardrail plot
 └── README.md
+
+
+
+📧 [praneethyelchuru15@gmail.com](mailto:praneethyelchuru15@gmail.com) | 🔗 [GitHub](https://github.com/praneethyelchuru15-dotcom) | 🆔 [ORCID: 0009-0005-8250-0563](https://orcid.org/0009-0005-8250-0563)
