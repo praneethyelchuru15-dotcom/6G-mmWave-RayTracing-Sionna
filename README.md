@@ -1,5 +1,6 @@
 # 6G mmWave Ray Tracing, AI-RAN & Closed-Loop ISAC Simulation Suite
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8250--0563-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8250-0563)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25304295.svg)](https://doi.org/10.5281/zenodo.25304295)
 [![Sionna](https://img.shields.io/badge/NVIDIA%20Sionna-v2.2.1-76B900?logo=nvidia&logoColor=white)](https://github.com/NVlabs/sionna)
 [![PyTorch](https://img.shields.io/badge/PyTorch-AI--RAN-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
